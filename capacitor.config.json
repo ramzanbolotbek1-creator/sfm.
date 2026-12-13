@@ -1,0 +1,8 @@
+{
+  "appId": "com.sfm.footballmanager",
+  "appName": "Super Football Manager",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#16211C"
+  }
+}
